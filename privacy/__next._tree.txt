@@ -1,0 +1,11 @@
+:HL["/_next/static/chunks/1pd1h8ajrypqq.css","style"]
+:HL["/_next/static/media/cormorant_garamond_latin_300_normal-s.p.075cfscyyepu7.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/cormorant_garamond_latin_400_italic-s.p.1zhb_kb4w2oq1.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/cormorant_garamond_latin_400_normal-s.p.1fm7t8dmldrtt.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/cormorant_garamond_latin_500_normal-s.p.1ua6lqq3rsqyo.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/hanken_grotesk_latin_400_normal-s.p.18lpns2xtfj9z.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/hanken_grotesk_latin_500_normal-s.p.2om_jlrhbwq6l.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/hanken_grotesk_latin_600_normal-s.p.0c7b5n7trqal9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"privacy","h":96,"c":"$Q2"}]]
+0:{"b":"wzW7D7zr1nTD0jvsl00oW","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
